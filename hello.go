@@ -5,7 +5,7 @@ import (
 	"time"
 )
 
-func main() {
+func runfunctionDemo2() {
 	fmt.Println("Hello, World!")
 	fmt.Println("The time now is", time.Now())
 }
