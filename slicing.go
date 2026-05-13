@@ -3,7 +3,7 @@ package main
 import "fmt"
 
 func main11()  {
-	names := [4]string{
+	names := []string{
 		"Swapan",
 		"Swapna",
 		"Jatak",
@@ -12,7 +12,7 @@ func main11()  {
 
 	fmt.Println(names)
 
-	a := names[0:2]
+	a := names[:2]
 	b := names[2:4]
 
 	fmt.Println(a,b)
